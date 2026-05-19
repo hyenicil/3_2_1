@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: 3_2_1
+vaadin:
+  launch-browser: true
