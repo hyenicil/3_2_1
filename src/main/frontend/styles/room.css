@@ -1,0 +1,70 @@
+.room-panel {
+    background: #1e2937;
+    border-radius: 24px;
+    padding: 45px 40px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.room-title {
+    font-size: 2.6rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #c4d0ff, #a5b4fc, #e0e7ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0 0 35px 0;
+    text-align: center;
+}
+
+/* Form Alanları */
+vaadin-text-field, vaadin-password-field, vaadin-integer-field {
+    --vaadin-input-field-background: #334155;
+    --vaadin-input-field-border-color: #64748b;
+    --vaadin-input-field-border-radius: 12px;
+    --vaadin-input-field-label-color: #94a3b8;
+}
+
+vaadin-text-field::part(input),
+vaadin-password-field::part(input),
+vaadin-integer-field::part(input) {
+    color: #e0f2fe;
+    font-size: 1.05rem;
+}
+
+/* Butonlar */
+.create-room-btn {
+    background: linear-gradient(135deg, #22d3ee, #67e8f9);
+    color: #0f172a;
+    font-weight: 700;
+    font-size: 1.1rem;
+    height: 45px;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 10px 20px rgba(103, 232, 249, 0.3);
+    transition: all 0.3s;
+}
+
+.create-room-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 25px rgba(103, 232, 249, 0.4);
+}
+
+.back-btn {
+    background: #475569;
+    color: #e2e8f0;
+    border: 1px solid #64748b;
+    border-radius: 14px;
+    font-weight: 600;
+    transition: all 0.3s;
+    height: 45px;
+}
+
+.back-btn:hover {
+    background: #334155;
+    color: white;
+}
+
+/* Küçük iyileştirmeler */
+vaadin-text-field, vaadin-password-field, vaadin-integer-field {
+    margin-bottom: 8px;
+}

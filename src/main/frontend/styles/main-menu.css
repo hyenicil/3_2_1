@@ -1,0 +1,83 @@
+.dark-background {
+    background: #0f172a;
+    min-height: 100vh;
+}
+
+.main-panel {
+    background: #1e2937;
+    border-radius: 20px;
+    padding: 50px 40px 40px 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    width: 740px;
+    text-align: center;
+}
+
+/* ====================== BAŞLIK ====================== */
+.big-title {
+    font-size: 4.8rem;
+    font-weight: 900;
+    background: linear-gradient(90deg, #c4b5fd, #a5b4fc, #e0e7ff);
+    color: white;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0 0 40px 0;
+    text-shadow: 0 0 30px rgba(165, 180, 252, 0.6);
+    letter-spacing: -2px;
+    line-height: 1.1;
+}
+
+/* ====================== BUTONLAR ====================== */
+.big-btn {
+    border: none;
+    border-radius: 16px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.single-btn {
+    background: linear-gradient(135deg, #22d3ee, #67e8f9);
+}
+
+.multi-btn {
+    background: linear-gradient(135deg, #a78bfa, #c084fc);
+}
+
+.big-btn:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.button-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 8px;
+}
+
+.main-text {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.sub-text {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+/* Küçük butonlar */
+.small-btn {
+    background: #334155;
+    color: #cbd5e1;
+    border: 1px solid #64748b;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.small-btn:hover {
+    background: #475569;
+    color: white;
+}
