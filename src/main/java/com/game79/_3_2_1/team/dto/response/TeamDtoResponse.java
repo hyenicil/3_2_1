@@ -1,6 +1,6 @@
-package com.game79._3_2_1.team.dto;
+package com.game79._3_2_1.team.dto.response;
 
-import com.yenicilh.footballbox.national.dto.response.NationalIdAndNameResponse;
+import com.game79._3_2_1.national.dto.response.NationalIdAndNameResponse;
 
 public record TeamDtoResponse(
         Long id,
